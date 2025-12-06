@@ -1,0 +1,13 @@
+[package]
+name = "apple_music"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+wry = "0.26"
+
+[build-dependencies]
+winres = "0.1"
+
+[package.metadata.windows]
+subsystem = "windows"
